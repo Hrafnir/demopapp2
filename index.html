@@ -50,4 +50,1078 @@
       font-size:18px; margin:0; letter-spacing:.2px;
     }
     .brand .sub{
-      font-size:13px; color:var(--muted
+      font-size:13px; color:var(--muted);
+    }
+    .tabs{
+      display:flex; gap:8px; flex-wrap:wrap;
+    }
+    .tabbtn{
+      border:1px solid var(--line);
+      background:var(--panel);
+      color:var(--text);
+      padding:9px 12px;
+      border-radius:999px;
+      cursor:pointer;
+      font-weight:600;
+      font-size:13px;
+      box-shadow: 0 1px 0 rgba(2,6,23,.03);
+    }
+    .tabbtn[aria-selected="true"]{
+      border-color:rgba(37,99,235,.35);
+      background:rgba(37,99,235,.08);
+      color:#0b2e7a;
+    }
+
+    main .wrap{ padding-top:18px; padding-bottom:30px; }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 420px 1fr;
+      gap:14px;
+      align-items:start;
+    }
+    @media (max-width: 980px){
+      .grid{ grid-template-columns: 1fr; }
+    }
+
+    .card{
+      background:var(--panel);
+      border:1px solid var(--line);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+    .card .hd{
+      padding:14px 14px 10px;
+      border-bottom:1px solid var(--line);
+      display:flex; align-items:flex-start; justify-content:space-between; gap:10px;
+    }
+    .card .hd h2{
+      margin:0;
+      font-size:14px;
+      letter-spacing:.2px;
+    }
+    .card .hd .hint{
+      margin-top:2px;
+      font-size:12px;
+      color:var(--muted);
+      line-height:1.3;
+      max-width: 520px;
+    }
+    .card .bd{ padding:14px; }
+
+    .row{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .row + .row{ margin-top:10px; }
+
+    .label{
+      font-size:12px;
+      color:var(--muted);
+      margin-bottom:6px;
+    }
+    .pill{
+      display:inline-flex; gap:8px; align-items:center;
+      border:1px solid var(--line);
+      padding:8px 10px;
+      border-radius:999px;
+      background:#fff;
+    }
+    .pill strong{ font-size:13px; }
+    .mono{ font-family:var(--mono); }
+    .small{ font-size:12px; color:var(--muted); }
+
+    .ctrl{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:10px;
+    }
+    .ctrlGroup{
+      border:1px dashed rgba(148,163,184,.7);
+      border-radius:12px;
+      padding:12px;
+      background:linear-gradient(180deg, rgba(248,250,252,.7), rgba(255,255,255,.9));
+    }
+    .ctrlTop{
+      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+      margin-bottom:10px;
+    }
+    .ctrlTop .title{
+      font-weight:700; font-size:13px;
+    }
+    .ctrlTop .desc{
+      font-size:12px; color:var(--muted);
+    }
+
+    .stepper{
+      display:grid;
+      grid-template-columns: 120px 1fr;
+      gap:10px;
+      align-items:center;
+      padding:10px 0;
+      border-top:1px solid rgba(226,232,240,.8);
+    }
+    .stepper:first-of-type{ border-top:none; padding-top:0; }
+    .stepper .name{
+      font-weight:700; font-size:13px;
+    }
+    .stepper .name .dot{
+      display:inline-block; width:10px; height:10px; border-radius:999px; margin-right:8px; transform: translateY(1px);
+    }
+    .stepper .controls{
+      display:flex; gap:8px; align-items:center; flex-wrap:wrap;
+    }
+    button.icon{
+      width:38px; height:34px; border-radius:10px;
+      border:1px solid var(--line);
+      background:#fff;
+      cursor:pointer;
+      font-weight:900;
+      box-shadow: 0 1px 0 rgba(2,6,23,.03);
+    }
+    button.icon:active{ transform: translateY(1px); }
+    input.num{
+      width:110px;
+      height:34px;
+      border-radius:10px;
+      border:1px solid var(--line);
+      padding:0 10px;
+      font-family:var(--mono);
+      font-size:13px;
+      background:#fff;
+    }
+    .btnRow{
+      display:flex; gap:8px; flex-wrap:wrap;
+      margin-top:10px;
+    }
+    .btn{
+      border:1px solid var(--line);
+      background:#fff;
+      border-radius:12px;
+      padding:9px 10px;
+      cursor:pointer;
+      font-weight:700;
+      font-size:13px;
+    }
+    .btn.primary{
+      background:rgba(37,99,235,.1);
+      border-color:rgba(37,99,235,.35);
+      color:#0b2e7a;
+    }
+    .btn.good{
+      background:rgba(16,185,129,.12);
+      border-color:rgba(16,185,129,.35);
+      color:#065f46;
+    }
+    .btn.warn{
+      background:rgba(245,158,11,.14);
+      border-color:rgba(245,158,11,.4);
+      color:#7c4a02;
+    }
+
+    .status{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:10px;
+    }
+    .status .box{
+      border:1px solid var(--line);
+      border-radius:12px;
+      padding:10px;
+      background:#fff;
+    }
+    .status .box .k{ font-size:12px; color:var(--muted); }
+    .status .box .v{ margin-top:4px; font-weight:800; }
+    .status .box .v.bad{ color:var(--bad); }
+    .status .box .v.warn{ color:var(--warn); }
+    .status .box .v.good{ color:var(--accent2); }
+    .status .box .more{ margin-top:6px; font-size:12px; color:var(--muted); line-height:1.35; }
+
+    canvas{
+      width:100%;
+      height:520px;
+      display:block;
+      background: radial-gradient(circle at 30% 20%, rgba(37,99,235,.10), rgba(16,185,129,.06), rgba(255,255,255,1) 65%);
+      border-top:1px solid var(--line);
+    }
+    .vizTop{
+      padding:14px;
+      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+    }
+    .bigFormula{
+      font-family:var(--mono);
+      font-weight:900;
+      font-size:16px;
+      letter-spacing:.2px;
+    }
+    .legend{
+      display:flex; gap:10px; flex-wrap:wrap;
+      font-size:12px; color:var(--muted);
+    }
+    .legend span{ display:inline-flex; align-items:center; gap:6px; }
+    .swatch{ width:10px; height:10px; border-radius:999px; display:inline-block; }
+
+    /* periodic table */
+    .ptWrap{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:14px;
+    }
+    .ptTools{
+      display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap;
+    }
+    .search{
+      display:flex; gap:8px; align-items:center;
+    }
+    .search input{
+      width:min(320px, 70vw);
+      height:36px;
+      border-radius:12px;
+      border:1px solid var(--line);
+      padding:0 12px;
+      font-family:var(--sans);
+      font-size:13px;
+      background:#fff;
+    }
+    .pt{
+      display:grid;
+      grid-template-columns: repeat(18, minmax(0, 1fr));
+      gap:6px;
+      user-select:none;
+    }
+    .el{
+      border:1px solid var(--line);
+      background:#fff;
+      border-radius:12px;
+      padding:10px 8px;
+      cursor:pointer;
+      min-height:52px;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      box-shadow: 0 1px 0 rgba(2,6,23,.03);
+      transition: transform .06s ease, border-color .06s ease, background .06s ease;
+    }
+    .el:hover{ transform: translateY(-1px); border-color: rgba(37,99,235,.35); }
+    .el .z{ font-size:11px; color:var(--muted); font-family:var(--mono); }
+    .el .sym{ font-size:15px; font-weight:900; letter-spacing:.2px; }
+    .el.selected{
+      border-color: rgba(37,99,235,.55);
+      background: rgba(37,99,235,.08);
+    }
+    .el.blank{
+      border:none; background:transparent; box-shadow:none; cursor:default;
+    }
+    .series{
+      display:grid;
+      grid-template-columns: repeat(15, minmax(0, 1fr));
+      gap:6px;
+    }
+    .seriesRow{
+      display:grid;
+      gap:8px;
+    }
+    .seriesHdr{
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      padding:10px 12px;
+      border:1px solid var(--line);
+      border-radius:12px;
+      background:#fff;
+    }
+    .seriesHdr .t{ font-weight:900; }
+    .note{
+      font-size:12px; color:var(--muted); line-height:1.4;
+    }
+
+    .kbd{
+      font-family:var(--mono);
+      font-size:12px;
+      border:1px solid var(--line);
+      background:#fff;
+      padding:2px 6px;
+      border-radius:8px;
+      color:var(--muted);
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div class="brand">
+        <h1>Atomverksted</h1>
+        <div class="sub">Bygg atomer med protoner, nøytroner og elektroner – koblet til periodesystemet</div>
+      </div>
+      <nav class="tabs" role="tablist" aria-label="Visninger">
+        <button class="tabbtn" role="tab" id="tab-builder" aria-controls="view-builder" aria-selected="true">Bygg atom</button>
+        <button class="tabbtn" role="tab" id="tab-pt" aria-controls="view-pt" aria-selected="false">Periodesystem</button>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <!-- BUILDER -->
+    <section id="view-builder" role="tabpanel" aria-labelledby="tab-builder">
+      <div class="grid">
+        <div class="card">
+          <div class="hd">
+            <div>
+              <h2>Kontroller</h2>
+              <div class="hint">
+                <span class="kbd">Protoner</span> bestemmer grunnstoffet (atomnummer <span class="mono">Z</span>).<br>
+                <span class="kbd">Nøytroner</span> gir isotoper (masse <span class="mono">A = Z + N</span>).<br>
+                <span class="kbd">Elektroner</span> gir ioner (ladning <span class="mono">q = Z − e</span>).
+              </div>
+            </div>
+          </div>
+          <div class="bd">
+            <div class="row" style="justify-content:space-between;">
+              <div class="pill">
+                <strong id="elTitle">—</strong>
+                <span class="small" id="elMeta">Velg et grunnstoff i periodesystemet</span>
+              </div>
+              <div class="pill" title="Bytt element ved å endre protoner (Z)">
+                <span class="small">Z:</span>
+                <input class="num" id="zInput" type="number" min="1" max="118" step="1" value="6" />
+              </div>
+            </div>
+
+            <div class="ctrl" style="margin-top:12px;">
+              <div class="ctrlGroup">
+                <div class="ctrlTop">
+                  <div>
+                    <div class="title">Bygg komponenter</div>
+                    <div class="desc">Juster antall partikler og se hva du har laget.</div>
+                  </div>
+                </div>
+
+                <div class="stepper">
+                  <div class="name"><span class="dot" style="background:var(--p)"></span>Protoner</div>
+                  <div class="controls">
+                    <button class="icon" id="pMinus" aria-label="Mindre protoner">−</button>
+                    <input class="num" id="pInput" type="number" min="1" max="118" step="1" value="6" />
+                    <button class="icon" id="pPlus" aria-label="Flere protoner">+</button>
+                    <span class="small">(<span class="mono">Z</span>)</span>
+                  </div>
+                </div>
+
+                <div class="stepper">
+                  <div class="name"><span class="dot" style="background:var(--n)"></span>Nøytroner</div>
+                  <div class="controls">
+                    <button class="icon" id="nMinus" aria-label="Mindre nøytroner">−</button>
+                    <input class="num" id="nInput" type="number" min="0" max="400" step="1" value="6" />
+                    <button class="icon" id="nPlus" aria-label="Flere nøytroner">+</button>
+                    <span class="small">(<span class="mono">N</span>)</span>
+                  </div>
+                </div>
+
+                <div class="stepper">
+                  <div class="name"><span class="dot" style="background:var(--e)"></span>Elektroner</div>
+                  <div class="controls">
+                    <button class="icon" id="eMinus" aria-label="Færre elektroner">−</button>
+                    <input class="num" id="eInput" type="number" min="0" max="300" step="1" value="6" />
+                    <button class="icon" id="ePlus" aria-label="Flere elektroner">+</button>
+                    <span class="small">(ladning <span class="mono" id="qMono">0</span>)</span>
+                  </div>
+                </div>
+
+                <div class="btnRow">
+                  <button class="btn primary" id="btnNeutral">Nøytral (e = Z)</button>
+                  <button class="btn good" id="btnStandard">Standardform (foreslått isotop)</button>
+                  <button class="btn warn" id="btnCommonIon">Vanlig ion (forslag)</button>
+                  <button class="btn" id="btnReset">Tilbakestill</button>
+                </div>
+
+                <div class="note" style="margin-top:10px;">
+                  <strong>NB:</strong> “Eksisterer / eksisterer ikke” vurderes her med en enkel fysikkmodell (semi-empirisk masseformel).
+                  Den gir ofte riktige “tendenser”, men er ikke en komplett nukliddatabase.
+                </div>
+              </div>
+
+              <div class="status">
+                <div class="box">
+                  <div class="k">Isotop / notasjon</div>
+                  <div class="v mono" id="isoNotation">—</div>
+                  <div class="more" id="isoExplain">—</div>
+                </div>
+                <div class="box">
+                  <div class="k">Kjerne: bundet?</div>
+                  <div class="v" id="nucStatus">—</div>
+                  <div class="more" id="nucDetails">—</div>
+                </div>
+                <div class="box">
+                  <div class="k">Elektronskall (Bohr-modell)</div>
+                  <div class="v mono" id="shells">—</div>
+                  <div class="more" id="shellHint">—</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="vizTop">
+            <div>
+              <div class="label">Du har bygget</div>
+              <div class="bigFormula" id="bigFormula">—</div>
+              <div class="small" id="bigSub">—</div>
+            </div>
+            <div class="legend" aria-label="Fargeforklaring">
+              <span><i class="swatch" style="background:var(--p)"></i>proton</span>
+              <span><i class="swatch" style="background:var(--n)"></i>nøytron</span>
+              <span><i class="swatch" style="background:var(--e)"></i>elektron</span>
+            </div>
+          </div>
+          <canvas id="viz" width="1000" height="520" aria-label="Atomvisualisering"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERIODIC TABLE -->
+    <section id="view-pt" role="tabpanel" aria-labelledby="tab-pt" hidden>
+      <div class="ptWrap">
+        <div class="card">
+          <div class="hd">
+            <div>
+              <h2>Periodesystem</h2>
+              <div class="hint">Klikk et grunnstoff for å velge det i atomverkstedet. Tips: søk på symbol (<span class="kbd">Fe</span>) eller navn (<span class="kbd">oxygen</span>).</div>
+            </div>
+          </div>
+          <div class="bd">
+            <div class="ptTools">
+              <div class="search">
+                <input id="ptSearch" type="text" placeholder="Søk (H, He, Carbon, Oxygen, ...)" />
+                <button class="btn" id="ptClear">Tøm</button>
+              </div>
+              <div class="note">Snarvei: Bytt tab med <span class="kbd">Bygg atom</span> / <span class="kbd">Periodesystem</span>.</div>
+            </div>
+
+            <div style="height:12px"></div>
+            <div id="ptMain" class="pt" aria-label="Periodesystem (hovedtabell)"></div>
+
+            <div style="height:14px"></div>
+            <div class="seriesRow">
+              <div class="seriesHdr">
+                <div class="t">Lantanider (La–Lu)</div>
+                <div class="note">Vises separat for ryddighet</div>
+              </div>
+              <div id="ptLan" class="series" aria-label="Lantanider"></div>
+            </div>
+
+            <div style="height:12px"></div>
+            <div class="seriesRow">
+              <div class="seriesHdr">
+                <div class="t">Aktinider (Ac–Lr)</div>
+                <div class="note">Vises separat for ryddighet</div>
+              </div>
+              <div id="ptAct" class="series" aria-label="Aktinider"></div>
+            </div>
+
+            <div style="height:14px"></div>
+            <div class="note">
+              <strong>Pedagogisk mål:</strong> Se sammenhengen mellom <span class="mono">Z</span> (grunnstoff), <span class="mono">N</span> (isotop) og elektroner (ion).
+              Prøv: Bygg <span class="kbd">Cl⁻</span> (klorid), <span class="kbd">Na⁺</span> (natriumion), eller <span class="kbd">C-14</span>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+(() => {
+  // ---------- DATA ----------
+  const ELEMENTS = [
+    {Z:1,s:"H",n:"Hydrogen"},{Z:2,s:"He",n:"Helium"},
+    {Z:3,s:"Li",n:"Lithium"},{Z:4,s:"Be",n:"Beryllium"},{Z:5,s:"B",n:"Boron"},{Z:6,s:"C",n:"Carbon"},{Z:7,s:"N",n:"Nitrogen"},{Z:8,s:"O",n:"Oxygen"},{Z:9,s:"F",n:"Fluorine"},{Z:10,s:"Ne",n:"Neon"},
+    {Z:11,s:"Na",n:"Sodium"},{Z:12,s:"Mg",n:"Magnesium"},{Z:13,s:"Al",n:"Aluminium"},{Z:14,s:"Si",n:"Silicon"},{Z:15,s:"P",n:"Phosphorus"},{Z:16,s:"S",n:"Sulfur"},{Z:17,s:"Cl",n:"Chlorine"},{Z:18,s:"Ar",n:"Argon"},
+    {Z:19,s:"K",n:"Potassium"},{Z:20,s:"Ca",n:"Calcium"},{Z:21,s:"Sc",n:"Scandium"},{Z:22,s:"Ti",n:"Titanium"},{Z:23,s:"V",n:"Vanadium"},{Z:24,s:"Cr",n:"Chromium"},{Z:25,s:"Mn",n:"Manganese"},{Z:26,s:"Fe",n:"Iron"},{Z:27,s:"Co",n:"Cobalt"},{Z:28,s:"Ni",n:"Nickel"},{Z:29,s:"Cu",n:"Copper"},{Z:30,s:"Zn",n:"Zinc"},
+    {Z:31,s:"Ga",n:"Gallium"},{Z:32,s:"Ge",n:"Germanium"},{Z:33,s:"As",n:"Arsenic"},{Z:34,s:"Se",n:"Selenium"},{Z:35,s:"Br",n:"Bromine"},{Z:36,s:"Kr",n:"Krypton"},
+    {Z:37,s:"Rb",n:"Rubidium"},{Z:38,s:"Sr",n:"Strontium"},{Z:39,s:"Y",n:"Yttrium"},{Z:40,s:"Zr",n:"Zirconium"},{Z:41,s:"Nb",n:"Niobium"},{Z:42,s:"Mo",n:"Molybdenum"},{Z:43,s:"Tc",n:"Technetium"},{Z:44,s:"Ru",n:"Ruthenium"},{Z:45,s:"Rh",n:"Rhodium"},{Z:46,s:"Pd",n:"Palladium"},{Z:47,s:"Ag",n:"Silver"},{Z:48,s:"Cd",n:"Cadmium"},
+    {Z:49,s:"In",n:"Indium"},{Z:50,s:"Sn",n:"Tin"},{Z:51,s:"Sb",n:"Antimony"},{Z:52,s:"Te",n:"Tellurium"},{Z:53,s:"I",n:"Iodine"},{Z:54,s:"Xe",n:"Xenon"},
+    {Z:55,s:"Cs",n:"Caesium"},{Z:56,s:"Ba",n:"Barium"},
+    {Z:57,s:"La",n:"Lanthanum"},{Z:58,s:"Ce",n:"Cerium"},{Z:59,s:"Pr",n:"Praseodymium"},{Z:60,s:"Nd",n:"Neodymium"},{Z:61,s:"Pm",n:"Promethium"},{Z:62,s:"Sm",n:"Samarium"},{Z:63,s:"Eu",n:"Europium"},{Z:64,s:"Gd",n:"Gadolinium"},{Z:65,s:"Tb",n:"Terbium"},{Z:66,s:"Dy",n:"Dysprosium"},{Z:67,s:"Ho",n:"Holmium"},{Z:68,s:"Er",n:"Erbium"},{Z:69,s:"Tm",n:"Thulium"},{Z:70,s:"Yb",n:"Ytterbium"},{Z:71,s:"Lu",n:"Lutetium"},
+    {Z:72,s:"Hf",n:"Hafnium"},{Z:73,s:"Ta",n:"Tantalum"},{Z:74,s:"W",n:"Tungsten"},{Z:75,s:"Re",n:"Rhenium"},{Z:76,s:"Os",n:"Osmium"},{Z:77,s:"Ir",n:"Iridium"},{Z:78,s:"Pt",n:"Platinum"},{Z:79,s:"Au",n:"Gold"},{Z:80,s:"Hg",n:"Mercury"},
+    {Z:81,s:"Tl",n:"Thallium"},{Z:82,s:"Pb",n:"Lead"},{Z:83,s:"Bi",n:"Bismuth"},{Z:84,s:"Po",n:"Polonium"},{Z:85,s:"At",n:"Astatine"},{Z:86,s:"Rn",n:"Radon"},
+    {Z:87,s:"Fr",n:"Francium"},{Z:88,s:"Ra",n:"Radium"},
+    {Z:89,s:"Ac",n:"Actinium"},{Z:90,s:"Th",n:"Thorium"},{Z:91,s:"Pa",n:"Protactinium"},{Z:92,s:"U",n:"Uranium"},{Z:93,s:"Np",n:"Neptunium"},{Z:94,s:"Pu",n:"Plutonium"},{Z:95,s:"Am",n:"Americium"},{Z:96,s:"Cm",n:"Curium"},{Z:97,s:"Bk",n:"Berkelium"},{Z:98,s:"Cf",n:"Californium"},{Z:99,s:"Es",n:"Einsteinium"},{Z:100,s:"Fm",n:"Fermium"},{Z:101,s:"Md",n:"Mendelevium"},{Z:102,s:"No",n:"Nobelium"},{Z:103,s:"Lr",n:"Lawrencium"},
+    {Z:104,s:"Rf",n:"Rutherfordium"},{Z:105,s:"Db",n:"Dubnium"},{Z:106,s:"Sg",n:"Seaborgium"},{Z:107,s:"Bh",n:"Bohrium"},{Z:108,s:"Hs",n:"Hassium"},{Z:109,s:"Mt",n:"Meitnerium"},{Z:110,s:"Ds",n:"Darmstadtium"},{Z:111,s:"Rg",n:"Roentgenium"},{Z:112,s:"Cn",n:"Copernicium"},
+    {Z:113,s:"Nh",n:"Nihonium"},{Z:114,s:"Fl",n:"Flerovium"},{Z:115,s:"Mc",n:"Moscovium"},{Z:116,s:"Lv",n:"Livermorium"},{Z:117,s:"Ts",n:"Tennessine"},{Z:118,s:"Og",n:"Oganesson"},
+  ];
+  const byZ = new Map(ELEMENTS.map(e => [e.Z, e]));
+  const bySym = new Map(ELEMENTS.map(e => [e.s.toLowerCase(), e]));
+  const byName = new Map(ELEMENTS.map(e => [e.n.toLowerCase(), e]));
+
+  // Period layout (symbols, 18 columns each).
+  const PERIODS = [
+    ["H","","","","","","","","","","","","","","","","","He"],
+    ["Li","Be","","","","","","","","","","","B","C","N","O","F","Ne"],
+    ["Na","Mg","","","","","","","","","","","Al","Si","P","S","Cl","Ar"],
+    ["K","Ca","Sc","Ti","V","Cr","Mn","Fe","Co","Ni","Cu","Zn","Ga","Ge","As","Se","Br","Kr"],
+    ["Rb","Sr","Y","Zr","Nb","Mo","Tc","Ru","Rh","Pd","Ag","Cd","In","Sn","Sb","Te","I","Xe"],
+    ["Cs","Ba","La","Hf","Ta","W","Re","Os","Ir","Pt","Au","Hg","Tl","Pb","Bi","Po","At","Rn"],
+    ["Fr","Ra","Ac","Rf","Db","Sg","Bh","Hs","Mt","Ds","Rg","Cn","Nh","Fl","Mc","Lv","Ts","Og"],
+  ];
+  const LANTH = ["La","Ce","Pr","Nd","Pm","Sm","Eu","Gd","Tb","Dy","Ho","Er","Tm","Yb","Lu"];
+  const ACTIN = ["Ac","Th","Pa","U","Np","Pu","Am","Cm","Bk","Cf","Es","Fm","Md","No","Lr"];
+
+  // ---------- STATE ----------
+  const state = {
+    p: 6,
+    n: 6,
+    e: 6,
+    selectedZ: 6,
+  };
+
+  // ---------- NUCLEAR MODEL (semi-empirical mass formula) ----------
+  const COEF = {
+    av: 15.75,  // volume
+    as: 17.8,   // surface
+    ac: 0.711,  // coulomb
+    aa: 23.7,   // asymmetry
+    ap: 34.0,   // pairing
+  };
+
+  function pairingTerm(A, Z){
+    if (A <= 0) return 0;
+    const N = A - Z;
+    if (A % 2 === 1) return 0;
+    // even A: distinguish even-even vs odd-odd
+    if (Z % 2 === 0 && N % 2 === 0) return +COEF.ap / Math.sqrt(A);
+    return -COEF.ap / Math.sqrt(A);
+  }
+
+  function bindingEnergy(A, Z){
+    if (!Number.isFinite(A) || !Number.isFinite(Z)) return NaN;
+    if (A <= 0 || Z < 0 || Z > A) return NaN;
+    const {av, as, ac, aa} = COEF;
+    const N = A - Z;
+    const A13 = Math.pow(A, 1/3);
+    const A23 = Math.pow(A, 2/3);
+    const volume = av * A;
+    const surface = as * A23;
+    const coulomb = ac * (Z * (Z - 1)) / A13;
+    const asym = aa * Math.pow(A - 2*Z, 2) / A;
+    const delta = pairingTerm(A, Z);
+    return volume - surface - coulomb - asym + delta; // MeV
+  }
+
+  function sepEnergies(A, Z){
+    const B = bindingEnergy(A, Z);
+    const Bn = bindingEnergy(A - 1, Z);
+    const Bp = bindingEnergy(A - 1, Z - 1);
+    const Sn = Number.isFinite(B) && Number.isFinite(Bn) ? (B - Bn) : NaN;
+    const Sp = Number.isFinite(B) && Number.isFinite(Bp) ? (B - Bp) : NaN;
+    return {B, Sn, Sp, BperA: Number.isFinite(B) ? (B / A) : NaN};
+  }
+
+  function betaOptimalZ(A){
+    // Approx. from minimizing mass with SEMF:
+    // Z0 ≈ A / (2 + (ac/(2*aa)) * A^(2/3))
+    const k = COEF.ac / (2 * COEF.aa);
+    const denom = 2 + k * Math.pow(A, 2/3);
+    return A / denom;
+  }
+
+  function nucleusAssessment(Z, N){
+    const A = Z + N;
+    if (Z < 1 || Z > 118) {
+      return {
+        ok:false,
+        level:"bad",
+        title:"Utenfor periodesystemet",
+        details:"Appen viser periodesystemet for Z = 1–118. Endre antall protoner (Z)."
+      };
+    }
+    if (N < 0 || A <= 0) {
+      return {
+        ok:false, level:"bad",
+        title:"Ugyldig kjerne",
+        details:"Du må ha N ≥ 0 og A = Z + N ≥ 1."
+      };
+    }
+    const {B, Sn, Sp, BperA} = sepEnergies(A, Z);
+
+    const bound = (Sn > 0) && (Sp > 0) && (B > 0);
+    const z0 = betaOptimalZ(A);
+    const deltaZ = Z - z0;
+
+    if (!bound){
+      const why = [
+        (Sn <= 0 ? "Sn ≤ 0 (neutron-drip: ekstra nøytroner blir ikke bundet)" : null),
+        (Sp <= 0 ? "Sp ≤ 0 (proton-drip: ekstra protoner blir ikke bundet)" : null),
+        (B <= 0 ? "B ≤ 0 (lav samlet bindingsenergi)" : null),
+      ].filter(Boolean).join(" • ");
+      return {
+        ok:false,
+        level:"bad",
+        title:"Sannsynlig ikke bundet (ikke-eksisterende kjerne)",
+        details:`Modellen antyder at denne kjernen faller fra hverandre. ${why ? "Årsak: " + why + "." : ""}`
+      };
+    }
+
+    // Bound, but stability varies
+    let stability = "radioaktiv";
+    let level = "warn";
+    if (Math.abs(deltaZ) <= 1 && BperA >= 7.5) { stability = "relativt stabil"; level = "good"; }
+    else if (Math.abs(deltaZ) <= 2) { stability = "nær stabilitetsdalen (beta-henfall mulig)"; level = "warn"; }
+    else { stability = "langt fra stabilitetsdalen (trolig raskt henfall)"; level = "warn"; }
+
+    return {
+      ok:true,
+      level,
+      title:`Bundet kjerne (${stability})`,
+      details:`SEMF: B/A ≈ ${BperA.toFixed(2)} MeV. Sn ≈ ${Sn.toFixed(2)} MeV, Sp ≈ ${Sp.toFixed(2)} MeV. Beta-optimal Z ved A=${A} er ~${z0.toFixed(1)} (du har Z=${Z}).`
+    };
+  }
+
+  function suggestStableA(Z){
+    // Scan A to find a bound nucleus with max B/A (heuristic "standardisotop").
+    // Keeps it fast: limit range.
+    const Amax = Math.max(Z + 10, Math.floor(3*Z + 80));
+    let best = null;
+    for (let A = Z; A <= Amax; A++){
+      const {B, Sn, Sp, BperA} = sepEnergies(A, Z);
+      if (!(Sn > 0 && Sp > 0 && B > 0)) continue;
+      if (!Number.isFinite(BperA)) continue;
+      // tiny preference for being near beta stability
+      const z0 = betaOptimalZ(A);
+      const penalty = 0.02 * Math.min(10, Math.abs(Z - z0)); // small
+      const score = BperA - penalty;
+      if (!best || score > best.score) best = {A, score, BperA};
+    }
+    return best ? best.A : (2*Z);
+  }
+
+  function commonIonSuggestion(Z){
+    // Very simple chemistry heuristic by main group position (not exhaustive).
+    // Return target electron count for a common ion charge.
+    // Groups by Z ranges are not used; we just use periodic-table intuition for many cases.
+    const sym = byZ.get(Z)?.s ?? "";
+    // Noble gases: neutral
+    const noble = new Set(["He","Ne","Ar","Kr","Xe","Rn","Og"]);
+    if (noble.has(sym)) return {charge: 0, label:"edelgass: vanligvis nøytral"};
+    // Alkali metals: +1
+    const alkali = new Set(["Li","Na","K","Rb","Cs","Fr"]);
+    if (alkali.has(sym)) return {charge:+1, label:"+1 er vanlig (alkalimetall)"};
+    // Alkaline earth: +2
+    const alkEarth = new Set(["Be","Mg","Ca","Sr","Ba","Ra"]);
+    if (alkEarth.has(sym)) return {charge:+2, label:"+2 er vanlig (jordalkalimetall)"};
+    // Halogens: -1
+    const hal = new Set(["F","Cl","Br","I","At","Ts"]);
+    if (hal.has(sym)) return {charge:-1, label:"−1 er vanlig (halogen)"};
+    // Chalcogens: -2
+    const chal = new Set(["O","S","Se","Te","Po","Lv"]);
+    if (chal.has(sym)) return {charge:-2, label:"−2 er vanlig (kalkogen)"};
+    // Group 13 often +3
+    const g13 = new Set(["B","Al","Ga","In","Tl","Nh"]);
+    if (g13.has(sym)) return {charge:+3, label:"+3 er vanlig (gruppe 13)"};
+    // Nitrogen group often -3 (nonmetals), +5 also possible; choose -3 for teaching ions.
+    const g15 = new Set(["N","P","As","Sb","Bi","Mc"]);
+    if (g15.has(sym)) return {charge:-3, label:"−3 kan være vanlig (gruppe 15)"};
+    // Default: suggest neutral
+    return {charge: 0, label:"varierer: foreslår nøytral som standard"};
+  }
+
+  // ---------- ELECTRON SHELLS (Bohr model) ----------
+  function shellsForElectrons(eCount){
+    let remaining = Math.max(0, Math.floor(eCount));
+    const shells = [];
+    let n = 1;
+    while (remaining > 0 && n <= 10){
+      const cap = 2 * n * n;      // 2n^2
+      const put = Math.min(cap, remaining);
+      shells.push(put);
+      remaining -= put;
+      n++;
+    }
+    return {shells, overflow: remaining};
+  }
+
+  // ---------- UI WIRING ----------
+  const $ = (id) => document.getElementById(id);
+
+  const tabBuilder = $("tab-builder");
+  const tabPt = $("tab-pt");
+  const viewBuilder = $("view-builder");
+  const viewPt = $("view-pt");
+
+  function switchTab(which){
+    const builder = which === "builder";
+    tabBuilder.setAttribute("aria-selected", builder ? "true" : "false");
+    tabPt.setAttribute("aria-selected", builder ? "false" : "true");
+    viewBuilder.hidden = !builder;
+    viewPt.hidden = builder;
+  }
+  tabBuilder.addEventListener("click", () => switchTab("builder"));
+  tabPt.addEventListener("click", () => switchTab("pt"));
+
+  // Inputs
+  const pInput = $("pInput");
+  const nInput = $("nInput");
+  const eInput = $("eInput");
+  const zInput = $("zInput");
+
+  function clamp(v, min, max){ return Math.max(min, Math.min(max, v)); }
+
+  function setCounts({p, n, e}, syncZ=true){
+    if (Number.isFinite(p)) state.p = clamp(Math.round(p), 1, 118);
+    if (Number.isFinite(n)) state.n = clamp(Math.round(n), 0, 400);
+    if (Number.isFinite(e)) state.e = clamp(Math.round(e), 0, 300);
+    if (syncZ) state.selectedZ = state.p;
+
+    pInput.value = state.p;
+    nInput.value = state.n;
+    eInput.value = state.e;
+    zInput.value = state.p;
+
+    render();
+    highlightSelectedInPT();
+  }
+
+  function setZ(z){
+    z = clamp(Math.round(z), 1, 118);
+    state.selectedZ = z;
+    // keep current N and e unless we want to sync p
+    setCounts({p:z}, true);
+  }
+
+  pInput.addEventListener("input", () => setCounts({p: +pInput.value}));
+  nInput.addEventListener("input", () => setCounts({n: +nInput.value}, false));
+  eInput.addEventListener("input", () => setCounts({e: +eInput.value}, false));
+  zInput.addEventListener("input", () => setZ(+zInput.value));
+
+  $("pMinus").addEventListener("click", () => setCounts({p: state.p - 1}));
+  $("pPlus").addEventListener("click", () => setCounts({p: state.p + 1}));
+  $("nMinus").addEventListener("click", () => setCounts({n: state.n - 1}, false));
+  $("nPlus").addEventListener("click", () => setCounts({n: state.n + 1}, false));
+  $("eMinus").addEventListener("click", () => setCounts({e: state.e - 1}, false));
+  $("ePlus").addEventListener("click", () => setCounts({e: state.e + 1}, false));
+
+  $("btnNeutral").addEventListener("click", () => setCounts({e: state.p}, false));
+  $("btnReset").addEventListener("click", () => setCounts({p: 6, n: 6, e: 6}, true));
+
+  $("btnStandard").addEventListener("click", () => {
+    const Z = state.p;
+    const A = suggestStableA(Z);
+    const N = A - Z;
+    setCounts({n: N, e: Z}, false);
+  });
+
+  $("btnCommonIon").addEventListener("click", () => {
+    const Z = state.p;
+    const sug = commonIonSuggestion(Z);
+    const targetE = Z - sug.charge;  // q = Z - e => e = Z - q
+    setCounts({e: clamp(targetE, 0, 300)}, false);
+    // also surface the reason in the UI quickly
+    $("isoExplain").textContent = `Ion-forslag: ${sug.label}. (Du kan alltid bygge “uvanlige” ioner også.)`;
+  });
+
+  // ---------- PERIODIC TABLE RENDER ----------
+  const ptMain = $("ptMain");
+  const ptLan = $("ptLan");
+  const ptAct = $("ptAct");
+  const ptSearch = $("ptSearch");
+
+  function makeCell(symbol){
+    if (!symbol){
+      const d = document.createElement("div");
+      d.className = "el blank";
+      return d;
+    }
+    const el = bySym.get(symbol.toLowerCase());
+    const d = document.createElement("div");
+    d.className = "el";
+    d.dataset.z = el?.Z ?? "";
+    d.dataset.sym = symbol;
+    d.title = el ? `${el.n} (Z=${el.Z})` : symbol;
+
+    const z = document.createElement("div");
+    z.className = "z";
+    z.textContent = el ? el.Z : "—";
+
+    const sym = document.createElement("div");
+    sym.className = "sym";
+    sym.textContent = symbol;
+
+    d.appendChild(z);
+    d.appendChild(sym);
+
+    d.addEventListener("click", () => {
+      if (!el) return;
+      setZ(el.Z);
+      switchTab("builder");
+    });
+    return d;
+  }
+
+  function renderPT(){
+    ptMain.innerHTML = "";
+    for (let r = 0; r < PERIODS.length; r++){
+      for (let c = 0; c < 18; c++){
+        ptMain.appendChild(makeCell(PERIODS[r][c]));
+      }
+    }
+    ptLan.innerHTML = "";
+    LANTH.forEach(s => ptLan.appendChild(makeCell(s)));
+    ptAct.innerHTML = "";
+    ACTIN.forEach(s => ptAct.appendChild(makeCell(s)));
+  }
+
+  function highlightSelectedInPT(){
+    const z = state.p;
+    document.querySelectorAll(".el.selected").forEach(x => x.classList.remove("selected"));
+    document.querySelectorAll(`.el[data-z="${z}"]`).forEach(x => x.classList.add("selected"));
+  }
+
+  function applyPTSearch(q){
+    q = (q || "").trim().toLowerCase();
+    const all = Array.from(document.querySelectorAll(".el[data-z]"));
+    if (!q){
+      all.forEach(d => d.style.display = "");
+      return;
+    }
+    all.forEach(d => {
+      const sym = (d.dataset.sym || "").toLowerCase();
+      const z = +d.dataset.z;
+      const el = byZ.get(z);
+      const name = (el?.n || "").toLowerCase();
+      const show = sym.includes(q) || name.includes(q) || String(z) === q;
+      d.style.display = show ? "" : "none";
+    });
+  }
+  ptSearch.addEventListener("input", () => applyPTSearch(ptSearch.value));
+  $("ptClear").addEventListener("click", () => { ptSearch.value=""; applyPTSearch(""); });
+
+  // ---------- NOTATION / TEXT ----------
+  function superscript(n){
+    const map = {"0":"⁰","1":"¹","2":"²","3":"³","4":"⁴","5":"⁵","6":"⁶","7":"⁷","8":"⁸","9":"⁹","-":"⁻","+":"⁺"};
+    return String(n).split("").map(ch => map[ch] ?? ch).join("");
+  }
+
+  function isotopeNotation(Z, N, e){
+    const A = Z + N;
+    const el = byZ.get(Z);
+    const sym = el?.s ?? "?";
+    const q = Z - e;
+    const charge = (q === 0) ? "" : (q === 1 ? "⁺" : q === -1 ? "⁻" : superscript(q > 0 ? `${q}+` : `${Math.abs(q)}-`));
+    // e.g. ¹⁴₆C²⁻ (we can't do subscript easily; do "A/Z" with mono + pretty)
+    return {
+      pretty: `${superscript(A)}${sym}${charge}`,
+      plain: `${A}-${sym}${q===0?"":(q>0?`(${q}+)`:`(${Math.abs(q)}-)`)}`
+    };
+  }
+
+  function ionName(q){
+    if (q === 0) return "Nøytralt atom";
+    if (q > 0) return `Kation (+${q})`;
+    return `Anion (${q})`;
+  }
+
+  // ---------- DRAWING ----------
+  const canvas = $("viz");
+  const ctx = canvas.getContext("2d");
+
+  function resizeCanvasToDisplaySize(){
+    const rect = canvas.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    const w = Math.max(600, Math.floor(rect.width * dpr));
+    const h = Math.floor(rect.height * dpr);
+    if (canvas.width !== w || canvas.height !== h){
+      canvas.width = w;
+      canvas.height = h;
+    }
+  }
+
+  function drawAtom(){
+    resizeCanvasToDisplaySize();
+    const W = canvas.width, H = canvas.height;
+
+    // Clear
+    ctx.clearRect(0,0,W,H);
+
+    const cx = W * 0.5;
+    const cy = H * 0.52;
+
+    // Background subtle grid
+    ctx.save();
+    ctx.globalAlpha = 0.05;
+    ctx.strokeStyle = "#0f172a";
+    const step = Math.round(Math.min(W,H) / 12);
+    for (let x=0; x<=W; x+=step){
+      ctx.beginPath(); ctx.moveTo(x,0); ctx.lineTo(x,H); ctx.stroke();
+    }
+    for (let y=0; y<=H; y+=step){
+      ctx.beginPath(); ctx.moveTo(0,y); ctx.lineTo(W,y); ctx.stroke();
+    }
+    ctx.restore();
+
+    // Electron shells
+    const {shells, overflow} = shellsForElectrons(state.e);
+    const baseR = Math.min(W, H) * 0.08;
+    const gap = Math.min(W, H) * 0.055;
+
+    ctx.save();
+    ctx.strokeStyle = "rgba(15,23,42,.18)";
+    ctx.lineWidth = Math.max(2, Math.round(Math.min(W,H) * 0.002));
+    shells.forEach((count, i) => {
+      const r = baseR + (i+1) * gap;
+      ctx.beginPath();
+      ctx.arc(cx, cy, r, 0, Math.PI*2);
+      ctx.stroke();
+
+      // electrons on ring
+      for (let k=0; k<count; k++){
+        const a = (k / count) * Math.PI*2 + (i*0.35);
+        const ex = cx + r * Math.cos(a);
+        const ey = cy + r * Math.sin(a);
+        ctx.fillStyle = "rgba(29,78,216,.95)";
+        ctx.beginPath();
+        ctx.arc(ex, ey, Math.max(4, Math.min(7, Math.round(Math.min(W,H)*0.008))), 0, Math.PI*2);
+        ctx.fill();
+        ctx.strokeStyle = "rgba(255,255,255,.85)";
+        ctx.lineWidth = 1;
+        ctx.stroke();
+      }
+    });
+    ctx.restore();
+
+    // Nucleus
+    const totalNucleons = state.p + state.n;
+    const nucR = Math.min(W, H) * 0.09 + Math.sqrt(totalNucleons) * 2;
+
+    // nucleus glow
+    ctx.save();
+    ctx.globalAlpha = 0.25;
+    const grad = ctx.createRadialGradient(cx,cy,0,cx,cy,nucR*2.2);
+    grad.addColorStop(0,"rgba(16,185,129,.25)");
+    grad.addColorStop(0.45,"rgba(37,99,235,.18)");
+    grad.addColorStop(1,"rgba(255,255,255,0)");
+    ctx.fillStyle = grad;
+    ctx.beginPath();
+    ctx.arc(cx,cy,nucR*2.2,0,Math.PI*2);
+    ctx.fill();
+    ctx.restore();
+
+    // Nucleon positions in spiral
+    const nucleons = [];
+    // create array with p protons + n neutrons
+    for (let i=0;i<state.p;i++) nucleons.push({t:"p"});
+    for (let i=0;i<state.n;i++) nucleons.push({t:"n"});
+    // deterministic shuffle-ish based on counts
+    let seed = (state.p*73856093) ^ (state.n*19349663) ^ (state.e*83492791);
+    function rand(){
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      return seed / 4294967296;
+    }
+    for (let i=nucleons.length-1;i>0;i--){
+      const j = Math.floor(rand()*(i+1));
+      [nucleons[i], nucleons[j]] = [nucleons[j], nucleons[i]];
+    }
+
+    const dotR = Math.max(7, Math.min(14, Math.round(Math.min(W,H) * 0.018)));
+    const spiralScale = dotR * 0.85;
+
+    nucleons.forEach((nu, i) => {
+      const a = i * 0.55;
+      const r = spiralScale * Math.sqrt(i) * 0.38;
+      const x = cx + r * Math.cos(a);
+      const y = cy + r * Math.sin(a);
+
+      ctx.fillStyle = nu.t === "p" ? "rgba(230,57,70,.95)" : "rgba(148,163,184,.95)";
+      ctx.beginPath();
+      ctx.arc(x,y,dotR,0,Math.PI*2);
+      ctx.fill();
+
+      // highlight
+      ctx.strokeStyle = "rgba(255,255,255,.85)";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+    });
+
+    // Center label
+    ctx.save();
+    ctx.fillStyle = "rgba(15,23,42,.82)";
+    ctx.font = `700 ${Math.round(Math.min(W,H)*0.03)}px ${getComputedStyle(document.body).fontFamily}`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    const el = byZ.get(state.p);
+    const sym = el?.s ?? "?";
+    ctx.fillText(sym, cx, cy);
+    ctx.restore();
+
+    // Overflow note
+    if (overflow > 0){
+      ctx.save();
+      ctx.fillStyle = "rgba(239,68,68,.9)";
+      ctx.font = `700 ${Math.round(Math.min(W,H)*0.022)}px ${getComputedStyle(document.body).fontFamily}`;
+      ctx.textAlign = "center";
+      ctx.fillText(`+${overflow} e⁻ (vises ikke)`, cx, H*0.93);
+      ctx.restore();
+    }
+  }
+
+  // ---------- RENDER ----------
+  function render(){
+    const Z = state.p;
+    const N = state.n;
+    const e = state.e;
+    const A = Z + N;
+    const q = Z - e;
+
+    $("qMono").textContent = (q === 0 ? "0" : (q > 0 ? `+${q}` : `${q}`));
+
+    const el = byZ.get(Z);
+    const elName = el ? `${el.n}` : "Ukjent";
+    $("elTitle").textContent = el ? `${el.s} – ${elName}` : `Z=${Z} – ukjent`;
+    $("elMeta").textContent = el ? `Atomnummer Z=${Z}` : `Velg Z i området 1–118`;
+
+    // Big formula
+    const not = isotopeNotation(Z, N, e);
+    $("bigFormula").textContent = `${el ? el.s : "?"}  |  Z=${Z}, N=${N}, e=${e}`;
+    $("bigSub").textContent = `${not.pretty}  •  A=${A}  •  ${ionName(q)}`;
+
+    // Isotope / notation card
+    $("isoNotation").textContent = `${not.pretty}   (også skrevet: ${not.plain})`;
+    const isoExpl = `Grunnstoff bestemmes av Z=${Z}. Isotopen bestemmes av A=${A} (Z+N). Ladning q=${q} (Z−e).`;
+    $("isoExplain").textContent = isoExpl;
+
+    // Nucleus assessment
+    const ass = nucleusAssessment(Z, N);
+    const st = $("nucStatus");
+    st.textContent = ass.title;
+    st.classList.remove("bad","warn","good");
+    st.classList.add(ass.level === "bad" ? "bad" : ass.level === "good" ? "good" : "warn");
+    $("nucDetails").textContent = ass.details;
+
+    // Shells
+    const sh = shellsForElectrons(e);
+    const shTxt = sh.shells.length ? sh.shells.join("–") : "0";
+    $("shells").textContent = shTxt;
+    const maxShell = sh.shells.length ? sh.shells.length : 1;
+    const hint = `Fordeling per skall (K, L, M, ...): ${shTxt}. Kapasitet per skall følger 2n².`;
+    $("shellHint").textContent = hint;
+
+    drawAtom();
+  }
+
+  // ---------- INIT ----------
+  renderPT();
+  setCounts({p:6,n:6,e:6}, true);
+
+  // Update drawing on resize
+  window.addEventListener("resize", () => drawAtom());
+
+  // Keyboard helpers
+  window.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape"){
+      // quick: go back to builder
+      switchTab("builder");
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
